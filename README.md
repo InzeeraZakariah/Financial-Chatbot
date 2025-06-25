@@ -1,3 +1,5 @@
+## Forage - GenAI Job Simulation powered by BGCX
+
 # Financial-Chatbot
 
 This chatbot is a "Financial query assistant" built using "Streamlit" and powered by data from a structured Excel file containing financial figures (e.g., revenue, income, assets) for major companies like Microsoft, Apple, and Tesla for the years 2020, 2021, and 2022.
