@@ -6,7 +6,7 @@ This chatbot is a "Financial query assistant" built using "Streamlit" and powere
 
 
 
-# How It Works:
+## How It Works:
 
 * Users type natural language queries (e.g., *"What is the income of Apple in 2021?"*).
 * The chatbot:
@@ -20,7 +20,7 @@ This chatbot is a "Financial query assistant" built using "Streamlit" and powere
   4. Looks up the corresponding value and returns a readable answer.
 
 
-# Predefined Queries It Understands
+## Predefined Queries It Understands
 
 * “What is the revenue of Microsoft in 2022?”
 * “Show me assets of Tesla for 2021.”
@@ -37,7 +37,7 @@ Years accepted:
 * `2020`, `2021`, `2022`
 
 
- # Limitations :
+ ## Limitations :
 
  * Only supports three companies and three years as defined in the dataset.
 * Queries must mention all three components: company, year, and financial term.
@@ -48,4 +48,12 @@ Years accepted:
 * Queries must mention all three components: company, year, and financial term.
 * No fuzzy matching: misspellings like “Microsft” or “revenu” will not work.
 * Cannot handle conversational context (e.g., follow-up questions like "What about 2021?").
+
+## 💬 Contact
+Created  by **Inzeera Z**  
+Pre-final year B.Tech | Artificial Intelligence & Data Science  
+📬 [LinkedIn](https://www.linkedin.com/in/inzeera-z-32741330a/) • 🐙 [GitHub](https://github.com/InzeeraZakariah)
+
+If you found this useful or are working on similar challenges, feel free to connect!
+
 
